@@ -1,0 +1,31 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "181",
+  "title": "Employees Earning More Than Their Managers",
+  "slug": "employees-earning-more-than-their-managers",
+  "url": "https://leetcode.com/problems/employees-earning-more-than-their-managers/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": "SQL",
+  "topics": [
+    "Database"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "Employee table:\n+----+-------+--------+-----------+\n| id | name  | salary | managerId |\n+----+-------+--------+-----------+\n| 1  | Joe   | 70000  | 3         |\n| 2  | Henry | 80000  | 4         |\n| 3  | Sam   | 60000  | Null      |\n| 4  | Max   | 90000  | Null      |\n+----+-------+--------+-----------+",
+      "output": "+----------+\n| Employee |\n+----------+\n| Joe      |\n+----------+",
+      "explanation": "Joe is the only employee who earns more than his manager."
+    }
+  ],
+  "constraints": [],
+  "followUp": null,
+  "hints": [],
+  "sampleTestCase": "{\"headers\": {\"Employee\": [\"id\", \"name\", \"salary\", \"managerId\"]}, \"rows\": {\"Employee\": [[1, \"Joe\", 70000, 3], [2, \"Henry\", 80000, 4], [3, \"Sam\", 60000, null], [4, \"Max\", 90000, null]]}}",
+  "expectedOutput": null,
+  "languages": [
+    "MySQL"
+  ]
+}
