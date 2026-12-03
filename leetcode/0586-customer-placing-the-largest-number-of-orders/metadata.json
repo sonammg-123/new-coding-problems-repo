@@ -1,0 +1,33 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "586",
+  "title": "Customer Placing the Largest Number of Orders",
+  "slug": "customer-placing-the-largest-number-of-orders",
+  "url": "https://leetcode.com/problems/customer-placing-the-largest-number-of-orders/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": "SQL",
+  "topics": [
+    "Database"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "Orders table:\n+--------------+-----------------+\n| order_number | customer_number |\n+--------------+-----------------+\n| 1            | 1               |\n| 2            | 2               |\n| 3            | 3               |\n| 4            | 3               |\n+--------------+-----------------+",
+      "output": "+-----------------+\n| customer_number |\n+-----------------+\n| 3               |\n+-----------------+",
+      "explanation": "The customer with number 3 has two orders, which is greater than either customer 1 or 2 because each of them only has one order.\nSo the result is customer_number 3."
+    }
+  ],
+  "constraints": [],
+  "followUp": "What if more than one customer has the largest number of orders, can you find all the customer_number in this case?",
+  "hints": [
+    "MySQL uses a different expression to get the first records other than MSSQL's TOP expression."
+  ],
+  "sampleTestCase": "{\"headers\":{\"orders\":[\"order_number\",\"customer_number\"]},\"rows\":{\"orders\":[[1,1],[2,2],[3,3],[4,3]]}}",
+  "expectedOutput": null,
+  "languages": [
+    "MySQL"
+  ]
+}
