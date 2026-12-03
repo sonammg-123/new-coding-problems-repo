@@ -1,0 +1,31 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "1070",
+  "title": "Product Sales Analysis III",
+  "slug": "product-sales-analysis-iii",
+  "url": "https://leetcode.com/problems/product-sales-analysis-iii/",
+  "difficulty": "Medium",
+  "premium": false,
+  "company": null,
+  "category": "SQL",
+  "topics": [
+    "Database"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "Sales table:\n+---------+------------+------+----------+-------+\n| sale_id | product_id | year | quantity | price |\n+---------+------------+------+----------+-------+\n| 1       | 100        | 2008 | 10       | 5000  |\n| 2       | 100        | 2009 | 12       | 5000  |\n| 7       | 200        | 2011 | 15       | 9000  |\n+---------+------------+------+----------+-------+",
+      "output": "+------------+------------+----------+-------+\n| product_id | first_year | quantity | price |\n+------------+------------+----------+-------+\n| 100        | 2008       | 10       | 5000  |\n| 200        | 2011       | 15       | 9000  |\n+------------+------------+----------+-------+",
+      "explanation": null
+    }
+  ],
+  "constraints": [],
+  "followUp": null,
+  "hints": [],
+  "sampleTestCase": "{\"headers\":{\"Sales\":[\"sale_id\",\"product_id\",\"year\",\"quantity\",\"price\"]},\"rows\":{\"Sales\":[[1,100,2008,10,5000],[2,100,2009,12,5000],[7,200,2011,15,9000]]}}",
+  "expectedOutput": null,
+  "languages": [
+    "MySQL"
+  ]
+}
