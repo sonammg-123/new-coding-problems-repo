@@ -1,0 +1,31 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "596",
+  "title": "Classes With at Least 5 Students",
+  "slug": "classes-with-at-least-5-students",
+  "url": "https://leetcode.com/problems/classes-with-at-least-5-students/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": "SQL",
+  "topics": [
+    "Database"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "Courses table:\n+---------+----------+\n| student | class    |\n+---------+----------+\n| A       | Math     |\n| B       | English  |\n| C       | Math     |\n| D       | Biology  |\n| E       | Math     |\n| F       | Computer |\n| G       | Math     |\n| H       | Math     |\n| I       | Math     |\n+---------+----------+",
+      "output": "+---------+\n| class   |\n+---------+\n| Math    |\n+---------+",
+      "explanation": "- Math has 6 students, so we include it.\n- English has 1 student, so we do not include it.\n- Biology has 1 student, so we do not include it.\n- Computer has 1 student, so we do not include it."
+    }
+  ],
+  "constraints": [],
+  "followUp": null,
+  "hints": [],
+  "sampleTestCase": "{\"headers\": {\"Courses\": [\"student\", \"class\"]}, \"rows\": {\"Courses\": [[\"A\", \"Math\"], [\"B\", \"English\"], [\"C\", \"Math\"], [\"D\", \"Biology\"], [\"E\", \"Math\"], [\"F\", \"Computer\"], [\"G\", \"Math\"], [\"H\", \"Math\"], [\"I\", \"Math\"]]}}",
+  "expectedOutput": null,
+  "languages": [
+    "MySQL"
+  ]
+}
