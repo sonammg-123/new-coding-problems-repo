@@ -1,0 +1,33 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "584",
+  "title": "Find Customer Referee",
+  "slug": "find-customer-referee",
+  "url": "https://leetcode.com/problems/find-customer-referee/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": "SQL",
+  "topics": [
+    "Database"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "Customer table:\n+----+------+------------+\n| id | name | referee_id |\n+----+------+------------+\n| 1  | Will | null       |\n| 2  | Jane | null       |\n| 3  | Alex | 2          |\n| 4  | Bill | null       |\n| 5  | Zack | 1          |\n| 6  | Mark | 2          |\n+----+------+------------+",
+      "output": "+------+\n| name |\n+------+\n| Will |\n| Jane |\n| Bill |\n| Zack |\n+------+",
+      "explanation": null
+    }
+  ],
+  "constraints": [],
+  "followUp": null,
+  "hints": [
+    "Be careful of the NULL value"
+  ],
+  "sampleTestCase": "{\"headers\":{\"Customer\":[\"id\",\"name\",\"referee_id\"]},\"rows\":{\"Customer\":[[1,\"Will\",null],[2,\"Jane\",null],[3,\"Alex\",2],[4,\"Bill\",null],[5,\"Zack\",1],[6,\"Mark\",2]]}}",
+  "expectedOutput": null,
+  "languages": [
+    "MySQL"
+  ]
+}
