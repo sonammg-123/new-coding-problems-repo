@@ -1,0 +1,48 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "560",
+  "title": "Subarray Sum Equals K",
+  "slug": "subarray-sum-equals-k",
+  "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
+  "difficulty": "Medium",
+  "premium": false,
+  "company": null,
+  "category": null,
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Prefix Sum"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "nums = [1,1,1], k = 2",
+      "output": "2",
+      "explanation": null
+    },
+    {
+      "exampleNumber": 2,
+      "input": "nums = [1,2,3], k = 3",
+      "output": "2",
+      "explanation": null
+    }
+  ],
+  "constraints": [
+    "1 <= nums.length <= 2 * 10^4",
+    "-1000 <= nums[i] <= 1000",
+    "-10^7 <= k <= 10^7"
+  ],
+  "followUp": null,
+  "hints": [
+    "Will Brute force work here? Try to optimize it.",
+    "Can we optimize it by using some extra space?",
+    "What about storing sum frequencies in a hash table? Will it be useful?",
+    "sum(i,j)=sum(0,j)-sum(0,i), where sum(i,j) represents the sum of all the elements from index i to j-1. Can we use this property to optimize it."
+  ],
+  "sampleTestCase": "[1,1,1]\n2",
+  "expectedOutput": null,
+  "languages": [
+    "Java"
+  ]
+}
