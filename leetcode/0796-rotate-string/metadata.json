@@ -1,0 +1,41 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "796",
+  "title": "Rotate String",
+  "slug": "rotate-string",
+  "url": "https://leetcode.com/problems/rotate-string/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": null,
+  "topics": [
+    "String",
+    "String Matching"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "s = \"abcde\", goal = \"cdeab\"",
+      "output": "true",
+      "explanation": "Rotating s to the left by 2 positions moves \"ab\" to the end, resulting in \"cdeab\", which is equal to goal."
+    },
+    {
+      "exampleNumber": 2,
+      "input": "s = \"abcde\", goal = \"abced\"",
+      "output": "false",
+      "explanation": "No sequence of rotations of s can produce \"abced\". The characters appear in a different relative order, so goal is not a rotation of s."
+    }
+  ],
+  "constraints": [
+    "1 <= s.length, goal.length <= 100",
+    "s and goal consist of lowercase English letters."
+  ],
+  "followUp": null,
+  "hints": [],
+  "sampleTestCase": "\"abcde\"\n\"cdeab\"",
+  "expectedOutput": null,
+  "languages": [
+    "Java"
+  ]
+}
