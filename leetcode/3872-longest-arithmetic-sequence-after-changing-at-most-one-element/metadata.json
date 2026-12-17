@@ -1,0 +1,46 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "3872",
+  "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+  "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+  "url": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/",
+  "difficulty": "Medium",
+  "premium": false,
+  "company": null,
+  "category": null,
+  "topics": [
+    "Array",
+    "Enumeration"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "nums = [9,7,5,10,1]",
+      "output": "5",
+      "explanation": "- Replace nums[3] = 10 with 3. The array becomes [9, 7, 5, 3, 1].\n\n- Select the subarray [9, 7, 5, 3, 1], which is arithmetic because consecutive elements have a common difference of -2."
+    },
+    {
+      "exampleNumber": 2,
+      "input": "nums = [1,2,6,7]",
+      "output": "3",
+      "explanation": "- Replace nums[0] = 1 with -2. The array becomes [-2, 2, 6, 7].\n\n- Select the subarray [-2, 2, 6, 7], which is arithmetic because consecutive elements have a common difference of 4."
+    }
+  ],
+  "constraints": [
+    "4 <= nums.length <= 10^5",
+    "1 <= nums[i] <= 10^5"
+  ],
+  "followUp": null,
+  "hints": [
+    "Precompute `L[i]` = length of longest arithmetic subarray ending at `i` using fixed differences.",
+    "Precompute `R[i]` = length of longest arithmetic subarray starting at `i`.",
+    "For each index `i` as the replaced element, check if neighbors allow a common difference `d = (nums[i+1] - nums[i-1]) / 2` and combine `L[i-1]` and `R[i+1]`.",
+    "Also consider extending only left or only right, and take the maximum over all positions."
+  ],
+  "sampleTestCase": "[9,7,5,10,1]",
+  "expectedOutput": null,
+  "languages": [
+    "Java"
+  ]
+}
