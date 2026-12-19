@@ -1,0 +1,48 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "3500",
+  "title": "Minimum Cost to Divide Array Into Subarrays",
+  "slug": "minimum-cost-to-divide-array-into-subarrays",
+  "url": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
+  "difficulty": "Hard",
+  "premium": false,
+  "company": null,
+  "category": null,
+  "topics": [
+    "Array",
+    "Dynamic Programming",
+    "Prefix Sum",
+    "Li Chao Tree"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "nums = [3,1,4], cost = [4,6,6], k = 1",
+      "output": "110",
+      "explanation": "The minimum total cost possible can be achieved by dividing nums into subarrays [3, 1] and [4].\n\n- The cost of the first subarray [3,1] is (3 + 1 + 1 * 1) * (4 + 6) = 50.\n\n- The cost of the second subarray [4] is (3 + 1 + 4 + 1 * 2) * 6 = 60."
+    },
+    {
+      "exampleNumber": 2,
+      "input": "nums = [4,8,5,1,14,2,2,12,1], cost = [7,2,8,4,2,2,1,1,2], k = 7",
+      "output": "985",
+      "explanation": "The minimum total cost possible can be achieved by dividing nums into subarrays [4, 8, 5, 1], [14, 2, 2], and [12, 1].\n\n- The cost of the first subarray [4, 8, 5, 1] is (4 + 8 + 5 + 1 + 7 * 1) * (7 + 2 + 8 + 4) = 525.\n\n- The cost of the second subarray [14, 2, 2] is (4 + 8 + 5 + 1 + 14 + 2 + 2 + 7 * 2) * (2 + 2 + 1) = 250.\n\n- The cost of the third subarray [12, 1] is (4 + 8 + 5 + 1 + 14 + 2 + 2 + 12 + 1 + 7 * 3) * (1 + 2) = 210."
+    }
+  ],
+  "constraints": [
+    "1 <= nums.length <= 1000",
+    "cost.length == nums.length",
+    "1 <= nums[i], cost[i] <= 1000",
+    "1 <= k <= 1000"
+  ],
+  "followUp": null,
+  "hints": [
+    "`dp[i]` is the minimum cost to split the array suffix starting at `i`.",
+    "Observe that no matter how many subarrays we have, if we have the first subarray on the left, the total cost of the previous subarrays increases by `k * total_cost_of_the_subarray`. This is because when we increase `i` to `(i + 1)`, the cost increase is just the suffix sum of the cost array."
+  ],
+  "sampleTestCase": "[3,1,4]\n[4,6,6]\n1",
+  "expectedOutput": null,
+  "languages": [
+    "Java"
+  ]
+}
