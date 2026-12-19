@@ -1,0 +1,47 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "1961",
+  "title": "Check If String Is a Prefix of Array",
+  "slug": "check-if-string-is-a-prefix-of-array",
+  "url": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": null,
+  "topics": [
+    "Array",
+    "Two Pointers",
+    "String"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "s = \"iloveleetcode\", words = [\"i\",\"love\",\"leetcode\",\"apples\"]",
+      "output": "true",
+      "explanation": "s can be made by concatenating \"i\", \"love\", and \"leetcode\" together."
+    },
+    {
+      "exampleNumber": 2,
+      "input": "s = \"iloveleetcode\", words = [\"apples\",\"i\",\"love\",\"leetcode\"]",
+      "output": "false",
+      "explanation": "It is impossible to make s using a prefix of arr."
+    }
+  ],
+  "constraints": [
+    "1 <= words.length <= 100",
+    "1 <= words[i].length <= 20",
+    "1 <= s.length <= 1000",
+    "words[i] and s consist of only lowercase English letters."
+  ],
+  "followUp": null,
+  "hints": [
+    "There are only words.length prefix strings.",
+    "Create all of them and see if s is one of them."
+  ],
+  "sampleTestCase": "\"iloveleetcode\"\n[\"i\",\"love\",\"leetcode\",\"apples\"]",
+  "expectedOutput": null,
+  "languages": [
+    "Java"
+  ]
+}
