@@ -1,0 +1,56 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "3545",
+  "title": "Minimum Deletions for At Most K Distinct Characters",
+  "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+  "url": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": null,
+  "topics": [
+    "Hash Table",
+    "String",
+    "Greedy",
+    "Sorting",
+    "Counting"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "s = \"abc\", k = 2",
+      "output": "1",
+      "explanation": "- s has three distinct characters: 'a', 'b' and 'c', each with a frequency of 1.\n\n- Since we can have at most k = 2 distinct characters, remove all occurrences of any one character from the string.\n\n- For example, removing all occurrences of 'c' results in at most k distinct characters. Thus, the answer is 1."
+    },
+    {
+      "exampleNumber": 2,
+      "input": "s = \"aabb\", k = 2",
+      "output": "0",
+      "explanation": "- s has two distinct characters ('a' and 'b') with frequencies of 2 and 2, respectively.\n\n- Since we can have at most k = 2 distinct characters, no deletions are required. Thus, the answer is 0."
+    },
+    {
+      "exampleNumber": 3,
+      "input": "s = \"yyyzz\", k = 1",
+      "output": "2",
+      "explanation": "- s has two distinct characters ('y' and 'z') with frequencies of 3 and 2, respectively.\n\n- Since we can have at most k = 1 distinct character, remove all occurrences of any one character from the string.\n\n- Removing all 'z' results in at most k distinct characters. Thus, the answer is 2."
+    }
+  ],
+  "constraints": [
+    "1 <= s.length <= 16",
+    "1 <= k <= 16",
+    "s consists only of lowercase English letters."
+  ],
+  "followUp": null,
+  "hints": [
+    "Compute the frequency of each character in `s` and collect these into a list `counts`.",
+    "Sort `counts` in ascending order.",
+    "Let `d` = (number of distinct characters) – `k`. If `d <= 0`, return 0.",
+    "Otherwise, the minimum deletions is the sum of the first `d` entries in `counts` (removing the `d` least-frequent characters)."
+  ],
+  "sampleTestCase": "\"abc\"\n2",
+  "expectedOutput": null,
+  "languages": [
+    "Java"
+  ]
+}
