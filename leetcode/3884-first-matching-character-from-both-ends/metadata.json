@@ -1,0 +1,49 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "3884",
+  "title": "First Matching Character From Both Ends",
+  "slug": "first-matching-character-from-both-ends",
+  "url": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": null,
+  "topics": [
+    "Two Pointers",
+    "String"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "s = \"abcacbd\"",
+      "output": "1",
+      "explanation": "At index i = 1, s[1] and s[5] are both 'b'.\n\nNo smaller index satisfies the condition, so the answer is 1."
+    },
+    {
+      "exampleNumber": 2,
+      "input": "s = \"abc\"",
+      "output": "1",
+      "explanation": "​​​​​​​At index i = 1, the two compared positions coincide, so both characters are 'b'.\n\nNo smaller index satisfies the condition, so the answer is 1."
+    },
+    {
+      "exampleNumber": 3,
+      "input": "s = \"abcdab\"",
+      "output": "-1",
+      "explanation": "​​​​​​​For every index i, the characters at positions i and n - i - 1 are different.\n\nTherefore, no valid index exists, so the answer is -1."
+    }
+  ],
+  "constraints": [
+    "1 <= n == s.length <= 100",
+    "s consists of lowercase English letters."
+  ],
+  "followUp": null,
+  "hints": [
+    "Use two pointers"
+  ],
+  "sampleTestCase": "\"abcacbd\"",
+  "expectedOutput": null,
+  "languages": [
+    "Java"
+  ]
+}
