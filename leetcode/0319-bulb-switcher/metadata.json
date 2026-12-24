@@ -1,0 +1,46 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "319",
+  "title": "Bulb Switcher",
+  "slug": "bulb-switcher",
+  "url": "https://leetcode.com/problems/bulb-switcher/",
+  "difficulty": "Medium",
+  "premium": false,
+  "company": null,
+  "category": null,
+  "topics": [
+    "Math",
+    "Brainteaser"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "n = 3",
+      "output": "1",
+      "explanation": "At first, the three bulbs are [off, off, off].\nAfter the first round, the three bulbs are [on, on, on].\nAfter the second round, the three bulbs are [on, off, on].\nAfter the third round, the three bulbs are [on, off, off].\nSo you should return 1 because there is only one bulb is on."
+    },
+    {
+      "exampleNumber": 2,
+      "input": "n = 0",
+      "output": "0",
+      "explanation": null
+    },
+    {
+      "exampleNumber": 3,
+      "input": "n = 1",
+      "output": "1",
+      "explanation": null
+    }
+  ],
+  "constraints": [
+    "0 <= n <= 10^9"
+  ],
+  "followUp": null,
+  "hints": [],
+  "sampleTestCase": "3",
+  "expectedOutput": null,
+  "languages": [
+    "Java"
+  ]
+}
