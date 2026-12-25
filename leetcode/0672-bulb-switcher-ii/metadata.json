@@ -1,0 +1,49 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "672",
+  "title": "Bulb Switcher II",
+  "slug": "bulb-switcher-ii",
+  "url": "https://leetcode.com/problems/bulb-switcher-ii/",
+  "difficulty": "Medium",
+  "premium": false,
+  "company": null,
+  "category": null,
+  "topics": [
+    "Math",
+    "Bit Manipulation",
+    "Depth-First Search",
+    "Breadth-First Search"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "n = 1, presses = 1",
+      "output": "2",
+      "explanation": "Status can be:\n- [off] by pressing button 1\n- [on] by pressing button 2"
+    },
+    {
+      "exampleNumber": 2,
+      "input": "n = 2, presses = 1",
+      "output": "3",
+      "explanation": "Status can be:\n- [off, off] by pressing button 1\n- [on, off] by pressing button 2\n- [off, on] by pressing button 3"
+    },
+    {
+      "exampleNumber": 3,
+      "input": "n = 3, presses = 1",
+      "output": "4",
+      "explanation": "Status can be:\n- [off, off, off] by pressing button 1\n- [on, off, on] by pressing button 2\n- [off, on, off] by pressing button 3\n- [off, on, on] by pressing button 4"
+    }
+  ],
+  "constraints": [
+    "1 <= n <= 1000",
+    "0 <= presses <= 1000"
+  ],
+  "followUp": null,
+  "hints": [],
+  "sampleTestCase": "1\n1",
+  "expectedOutput": null,
+  "languages": [
+    "Java"
+  ]
+}
