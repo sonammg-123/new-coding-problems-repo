@@ -1,0 +1,45 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "3842",
+  "title": "Toggle Light Bulbs",
+  "slug": "toggle-light-bulbs",
+  "url": "https://leetcode.com/problems/toggle-light-bulbs/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": null,
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Sorting",
+    "Simulation"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "bulbs = [10,30,20,10]",
+      "output": "[20,30]",
+      "explanation": "- The bulbs[0] = 10^th light bulb is currently off. We switch it on.\n\n- The bulbs[1] = 30^th light bulb is currently off. We switch it on.\n\n- The bulbs[2] = 20^th light bulb is currently off. We switch it on.\n\n- The bulbs[3] = 10^th light bulb is currently on. We switch it off.\n\n- In the end, the 20^th and the 30^th light bulbs are on."
+    },
+    {
+      "exampleNumber": 2,
+      "input": "bulbs = [100,100]",
+      "output": "[]",
+      "explanation": "- The bulbs[0] = 100^th light bulb is currently off. We switch it on.\n\n- The bulbs[1] = 100^th light bulb is currently on. We switch it off.\n\n- In the end, no light bulb is on."
+    }
+  ],
+  "constraints": [
+    "1 <= bulbs.length <= 100",
+    "1 <= bulbs[i] <= 100"
+  ],
+  "followUp": null,
+  "hints": [
+    "Simulate as described"
+  ],
+  "sampleTestCase": "[10,30,20,10]",
+  "expectedOutput": null,
+  "languages": [
+    "Java"
+  ]
+}
