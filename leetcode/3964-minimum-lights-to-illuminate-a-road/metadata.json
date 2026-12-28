@@ -1,0 +1,45 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "3964",
+  "title": "Minimum Lights to Illuminate a Road",
+  "slug": "minimum-lights-to-illuminate-a-road",
+  "url": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/",
+  "difficulty": "Medium",
+  "premium": false,
+  "company": null,
+  "category": null,
+  "topics": [
+    "Array",
+    "Prefix Sum"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "lights = [0,0,0,0]",
+      "output": "2",
+      "explanation": "One optimal placement is:\n\n- Install an additional bulb at position 1, illuminating positions [0, 1, 2].\n\n- Install an additional bulb at position 3, illuminating positions [2, 3].\n\nTherefore, the minimum number of additional bulbs required is 2."
+    },
+    {
+      "exampleNumber": 2,
+      "input": "lights = [0,0,0,2,0]",
+      "output": "1",
+      "explanation": "- Since lights[3] = 2, the working bulb at position 3 illuminates positions [1, 2, 3, 4].\n\n- Installing an additional bulb at position 1 illuminates positions [0, 1, 2], making every position visible.\n\n- Therefore, the minimum number of additional bulbs required is 1."
+    }
+  ],
+  "constraints": [
+    "1 <= n == lights.length <= 10^5",
+    "0 <= lights[i] <= n"
+  ],
+  "followUp": null,
+  "hints": [
+    "First mark all positions already visible from the existing working bulbs.",
+    "Then scan the road from left to right. Whenever you find the first invisible position `i`, install a new bulb as far right as possible while still covering `i`.",
+    "Since each additional bulb covers distance 1, the best position is usually `i + 1`, unless it goes out of bounds. After placing it, skip all positions it covers."
+  ],
+  "sampleTestCase": "[0,0,0,0]",
+  "expectedOutput": null,
+  "languages": [
+    "Java"
+  ]
+}
