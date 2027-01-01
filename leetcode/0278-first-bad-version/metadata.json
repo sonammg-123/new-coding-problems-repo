@@ -1,0 +1,40 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "278",
+  "title": "First Bad Version",
+  "slug": "first-bad-version",
+  "url": "https://leetcode.com/problems/first-bad-version/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": null,
+  "topics": [
+    "Binary Search",
+    "Interactive"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "n = 5, bad = 4",
+      "output": "4",
+      "explanation": "call isBadVersion(3) -> false\ncall isBadVersion(5) -> true\ncall isBadVersion(4) -> true\nThen 4 is the first bad version."
+    },
+    {
+      "exampleNumber": 2,
+      "input": "n = 1, bad = 1",
+      "output": "1",
+      "explanation": null
+    }
+  ],
+  "constraints": [
+    "1 <= bad <= n <= 2^31 - 1"
+  ],
+  "followUp": null,
+  "hints": [],
+  "sampleTestCase": "5\n4",
+  "expectedOutput": null,
+  "languages": [
+    "Java"
+  ]
+}
