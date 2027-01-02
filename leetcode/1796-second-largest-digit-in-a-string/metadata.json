@@ -1,0 +1,44 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "1796",
+  "title": "Second Largest Digit in a String",
+  "slug": "second-largest-digit-in-a-string",
+  "url": "https://leetcode.com/problems/second-largest-digit-in-a-string/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": null,
+  "topics": [
+    "Hash Table",
+    "String"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "s = \"dfa12321afd\"",
+      "output": "2",
+      "explanation": "The digits that appear in s are [1, 2, 3]. The second largest digit is 2."
+    },
+    {
+      "exampleNumber": 2,
+      "input": "s = \"abc1111\"",
+      "output": "-1",
+      "explanation": "The digits that appear in s are [1]. There is no second largest digit."
+    }
+  ],
+  "constraints": [
+    "1 <= s.length <= 500",
+    "s consists of only lowercase English letters and digits."
+  ],
+  "followUp": null,
+  "hints": [
+    "First of all, get the distinct characters since we are only interested in those",
+    "Let's note that there might not be any digits."
+  ],
+  "sampleTestCase": "\"dfa12321afd\"",
+  "expectedOutput": null,
+  "languages": [
+    "Java"
+  ]
+}
