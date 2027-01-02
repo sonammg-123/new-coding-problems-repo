@@ -1,0 +1,50 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "709",
+  "title": "To Lower Case",
+  "slug": "to-lower-case",
+  "url": "https://leetcode.com/problems/to-lower-case/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": null,
+  "topics": [
+    "String"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "s = \"Hello\"",
+      "output": "\"hello\"",
+      "explanation": null
+    },
+    {
+      "exampleNumber": 2,
+      "input": "s = \"here\"",
+      "output": "\"here\"",
+      "explanation": null
+    },
+    {
+      "exampleNumber": 3,
+      "input": "s = \"LOVELY\"",
+      "output": "\"lovely\"",
+      "explanation": null
+    }
+  ],
+  "constraints": [
+    "1 <= s.length <= 100",
+    "s consists of printable ASCII characters."
+  ],
+  "followUp": null,
+  "hints": [
+    "Most languages support lowercase conversion for a string data type. However, that is certainly not the purpose of the problem. Think about how the implementation of the lowercase function call can be done easily.",
+    "**Think ASCII!**",
+    "Think about the different capital letters and their ASCII codes and how that relates to their lowercase counterparts. Does there seem to be any pattern there? Any mathematical relationship that we can use?"
+  ],
+  "sampleTestCase": "\"Hello\"",
+  "expectedOutput": null,
+  "languages": [
+    "Java"
+  ]
+}
