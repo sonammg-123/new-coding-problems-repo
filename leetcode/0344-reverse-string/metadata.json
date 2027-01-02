@@ -1,0 +1,43 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "344",
+  "title": "Reverse String",
+  "slug": "reverse-string",
+  "url": "https://leetcode.com/problems/reverse-string/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": null,
+  "topics": [
+    "Two Pointers",
+    "String"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "s = [\"h\",\"e\",\"l\",\"l\",\"o\"]",
+      "output": "[\"o\",\"l\",\"l\",\"e\",\"h\"]",
+      "explanation": null
+    },
+    {
+      "exampleNumber": 2,
+      "input": "s = [\"H\",\"a\",\"n\",\"n\",\"a\",\"h\"]",
+      "output": "[\"h\",\"a\",\"n\",\"n\",\"a\",\"H\"]",
+      "explanation": null
+    }
+  ],
+  "constraints": [
+    "1 <= s.length <= 10^5",
+    "s[i] is a printable ascii character."
+  ],
+  "followUp": null,
+  "hints": [
+    "The entire logic for reversing a string is based on using the opposite directional two-pointer approach!"
+  ],
+  "sampleTestCase": "[\"h\",\"e\",\"l\",\"l\",\"o\"]",
+  "expectedOutput": null,
+  "languages": [
+    "Java"
+  ]
+}
